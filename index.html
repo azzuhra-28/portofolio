@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Intan Azzuhra Permadani</title>
+  <meta name="description" content="Portofolio Intan Azzuhra Permadani — D4 Sains Data Terapan PENS. Machine learning, data visualization, NLP, computer vision, dan IoT." />
+  <meta name="author" content="Intan Azzuhra Permadani" />
+  <meta name="theme-color" content="#f4f8ff" id="metaThemeColor" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Intan Azzuhra Permadani | Data Science Portfolio" />
+  <meta property="og:description" content="Machine learning, analisis data, visualisasi interaktif, NLP, dan IoT." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" />
+  <script>
+    (function() {
+      var savedTheme = localStorage.getItem('portfolio_theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      var savedLang = localStorage.getItem('portfolio_lang') || 'id';
+      document.documentElement.setAttribute('lang', savedLang);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Azzuhra<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">Tentang</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Keahlian</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Proyek</a></li>
+        <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Kontak</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti tema cerah/gelap" title="Cerah / Gelap">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <!-- Ambient sky-blue blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-kicker">
+        <span class="sparkle-icon">✦</span>
+        <span data-i18n="hero.kicker">PORTOFOLIO SAINS DATA</span>
+      </div>
+      <h1 class="hero-name">
+        <span data-i18n="hero.greeting">Halo, Saya</span>
+        <span class="gradient-text" id="heroName">Azzuhra</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span data-i18n="hero.rolePrefix">Saya seorang </span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc" id="heroDesc" data-i18n="hero.desc">
+        Mahasiswi D4 Sains Data Terapan di PENS yang antusias mengubah data mentah menjadi insight bernilai melalui machine learning, analisis data, dan visualisasi dashboard interaktif.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> <span data-i18n="hero.ctaProjects">Lihat Proyek Saya</span>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> <span data-i18n="hero.ctaContact">Hubungi Saya</span>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/intan-azzuhra-300a78334/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:intanazzuhra753@gmail.com" class="social-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-container">
+        <div class="sparkle-float s-1">✦</div>
+        <div class="sparkle-float s-2">✦</div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-wrapper">
+          <img src="assets/avatar.jpg" alt="Foto Intan Azzuhra Permadani" class="avatar-img" onerror="this.style.display='none'; document.getElementById('avatarPlaceholder').style.display='flex'" />
+          <div class="avatar-placeholder" id="avatarPlaceholder">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+        <!-- Floating tech badges -->
+        <div class="float-badge float-1" title="Python"><i class="fab fa-python"></i></div>
+        <div class="float-badge float-2" title="Machine Learning"><i class="fas fa-brain"></i></div>
+        <div class="float-badge float-3" title="SQL &amp; Data Engineering"><i class="fas fa-database"></i></div>
+        <div class="float-badge float-4" title="Data Visualization"><i class="fas fa-chart-line"></i></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span data-i18n="hero.scroll">Gulir ke bawah</span>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="about.tag">Profil Singkat</span>
+        <h2 class="section-title"><span data-i18n="about.titlePre">Tentang</span> <span class="gradient-text" data-i18n="about.titlePost">Saya</span></h2>
+        <p class="section-subtitle" data-i18n="about.subtitle">Mengenal latar belakang akademik dan fokus keahlian saya</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text glass-card">
+          <p id="aboutDesc1" data-i18n="about.desc1">
+            Saya <strong>Intan Azzuhra Permadani</strong>, mahasiswi D4 Sains Data Terapan di Politeknik Elektronika Negeri Surabaya (PENS) dengan minat kuat pada machine learning, analisis data, dan visualisasi data.
+          </p>
+          <p id="aboutDesc2" data-i18n="about.desc2">
+            Berpengalaman mengerjakan proyek akademik mulai dari eksplorasi data, klasifikasi dan penanganan data tidak seimbang, sistem rekomendasi, text mining, hingga membangun dashboard interaktif dan memahami dasar pipeline ETL serta pemrosesan data terdistribusi.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num">3.44</span>
+              <span data-i18n="about.statGpa">IPK / 4.00</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num" id="projectCount">8+</span>
+              <span data-i18n="about.statProjects">Proyek</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num" id="expYear">2024</span>
+              <span data-i18n="about.statSince">Angkatan PENS</span>
+            </div>
+          </div>
+          <a href="assets/cv.pdf" class="btn btn-primary" download id="cvBtn">
+            <i class="fas fa-download"></i> <span data-i18n="about.downloadCv">Unduh CV</span>
+          </a>
+        </div>
+
+        <div class="about-info glass-card">
+          <h3 data-i18n="about.quickInfo">Info Singkat</h3>
+          <ul class="info-list">
+            <li>
+              <i class="fas fa-user"></i>
+              <span><strong data-i18n="info.nameLabel">Nama:</strong> <span>Intan Azzuhra Permadani</span></span>
+            </li>
+            <li>
+              <i class="fas fa-user-graduate"></i>
+              <span><strong data-i18n="info.eduLabel">Pendidikan:</strong> <span id="degree" data-i18n="info.eduValue">D4 Sains Data Terapan — PENS (2024 – Sekarang)</span></span>
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span><strong data-i18n="info.locLabel">Lokasi:</strong> <span id="location">Surabaya, Indonesia</span></span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span><strong data-i18n="info.emailLabel">Email:</strong> <a href="mailto:intanazzuhra753@gmail.com" id="emailLink">intanazzuhra753@gmail.com</a></span>
+            </li>
+            <li>
+              <i class="fab fa-github"></i>
+              <span><strong>GitHub:</strong> <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" id="githubLink">@azzuhra-28</a></span>
+            </li>
+            <li>
+              <i class="fab fa-linkedin"></i>
+              <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/intan-azzuhra-300a78334/" target="_blank" rel="noopener noreferrer" id="linkedinLink">linkedin.com/in/intan-azzuhra-300a78334</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="skills.tag">Kemampuan Teknis</span>
+        <h2 class="section-title"><span data-i18n="skills.titlePre">Keahlian</span> <span class="gradient-text" data-i18n="skills.titlePost">Saya</span></h2>
+        <p class="section-subtitle" data-i18n="skills.subtitle">Teknologi, library, dan tools yang saya gunakan dalam pengembangan solusi berbasis data</p>
+      </div>
+
+      <div class="skills-tabs">
+        <button type="button" class="tab-btn active" data-tab="all" data-i18n="skills.tabAll">Semua</button>
+        <button type="button" class="tab-btn" data-tab="programming" data-i18n="skills.tabProg">Pemrograman &amp; Web</button>
+        <button type="button" class="tab-btn" data-tab="ml" data-i18n="skills.tabMl">Machine Learning</button>
+        <button type="button" class="tab-btn" data-tab="viz" data-i18n="skills.tabViz">Analisis &amp; Visualisasi</button>
+        <button type="button" class="tab-btn" data-tab="dataeng" data-i18n="skills.tabEng">Data Engineering</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Programming & App Dev -->
+        <div class="skill-card glass-card" data-category="programming">
+          <div class="skill-icon"><i class="fab fa-python" style="color:#3b82f6"></i></div>
+          <span class="skill-name">Python (Pandas, NumPy)</span>
+          <span class="skill-level" data-i18n="level.core">Utama</span>
+        </div>
+        <div class="skill-card glass-card" data-category="programming">
+          <div class="skill-icon"><i class="fas fa-database" style="color:#0284c7"></i></div>
+          <span class="skill-name">SQL</span>
+          <span class="skill-level" data-i18n="level.core">Utama</span>
+        </div>
+        <div class="skill-card glass-card" data-category="programming">
+          <div class="skill-icon"><i class="fas fa-chart-area" style="color:#ef4444"></i></div>
+          <span class="skill-name">Streamlit</span>
+          <span class="skill-level" data-i18n="level.app">Web &amp; Dashboard</span>
+        </div>
+        <div class="skill-card glass-card" data-category="programming">
+          <div class="skill-icon"><i class="fab fa-react" style="color:#0ea5e9"></i></div>
+          <span class="skill-name">React &amp; JavaScript</span>
+          <span class="skill-level" data-i18n="level.app">Web &amp; Dashboard</span>
+        </div>
+
+        <!-- Machine Learning -->
+        <div class="skill-card glass-card" data-category="ml">
+          <div class="skill-icon"><i class="fas fa-brain" style="color:#6366f1"></i></div>
+          <span class="skill-name">Scikit-Learn &amp; PyCaret</span>
+          <span class="skill-level" data-i18n="level.ml">Pemodelan ML</span>
+        </div>
+        <div class="skill-card glass-card" data-category="ml">
+          <div class="skill-icon"><i class="fas fa-balance-scale" style="color:#0ea5e9"></i></div>
+          <span class="skill-name">Classification &amp; SMOTE</span>
+          <span class="skill-level" data-i18n="level.mlEval">Evaluasi ROC-AUC</span>
+        </div>
+        <div class="skill-card glass-card" data-category="ml">
+          <div class="skill-icon"><i class="fas fa-comment-dots" style="color:#10b981"></i></div>
+          <span class="skill-name">Text Mining &amp; NLP</span>
+          <span class="skill-level" data-i18n="level.nlp">TF-IDF, Cosine, n-gram</span>
+        </div>
+        <div class="skill-card glass-card" data-category="ml">
+          <div class="skill-icon"><i class="fas fa-wand-magic-sparkles" style="color:#ec4899"></i></div>
+          <span class="skill-name">Recommender &amp; Anomaly</span>
+          <span class="skill-level" data-i18n="level.rec">CBF &amp; Isolation Forest</span>
+        </div>
+        <div class="skill-card glass-card" data-category="ml">
+          <div class="skill-icon"><i class="fas fa-eye" style="color:#f59e0b"></i></div>
+          <span class="skill-name">Computer Vision (CNN)</span>
+          <span class="skill-level" data-i18n="level.dl">TensorFlow / Keras</span>
+        </div>
+
+        <!-- Analysis & Visualization -->
+        <div class="skill-card glass-card" data-category="viz">
+          <div class="skill-icon"><i class="fas fa-chart-bar" style="color:#eab308"></i></div>
+          <span class="skill-name">Power BI &amp; Tableau</span>
+          <span class="skill-level" data-i18n="level.bi">BI Dashboard</span>
+        </div>
+        <div class="skill-card glass-card" data-category="viz">
+          <div class="skill-icon"><i class="fas fa-chart-pie" style="color:#3b82f6"></i></div>
+          <span class="skill-name">Looker Studio &amp; Grafana</span>
+          <span class="skill-level" data-i18n="level.viz">Visualisasi</span>
+        </div>
+        <div class="skill-card glass-card" data-category="viz">
+          <div class="skill-icon"><i class="fas fa-map-marked-alt" style="color:#10b981"></i></div>
+          <span class="skill-name">EDA &amp; Leaflet.js</span>
+          <span class="skill-level" data-i18n="level.eda">Data Cleaning &amp; Map</span>
+        </div>
+
+        <!-- Data Engineering & Tools -->
+        <div class="skill-card glass-card" data-category="dataeng">
+          <div class="skill-icon"><i class="fas fa-server" style="color:#0284c7"></i></div>
+          <span class="skill-name">MySQL &amp; PostgreSQL</span>
+          <span class="skill-level" data-i18n="level.db">Basis Data</span>
+        </div>
+        <div class="skill-card glass-card" data-category="dataeng">
+          <div class="skill-icon"><i class="fas fa-project-diagram" style="color:#6366f1"></i></div>
+          <span class="skill-name">Pentaho PDI (ETL)</span>
+          <span class="skill-level" data-i18n="level.etl">ETL Pipeline</span>
+        </div>
+        <div class="skill-card glass-card" data-category="dataeng">
+          <div class="skill-icon"><i class="fas fa-stream" style="color:#0ea5e9"></i></div>
+          <span class="skill-name">Spark, Kafka &amp; Hive</span>
+          <span class="skill-level" data-i18n="level.bigdata">Big Data</span>
+        </div>
+        <div class="skill-card glass-card" data-category="dataeng">
+          <div class="skill-icon"><i class="fab fa-docker" style="color:#2563eb"></i></div>
+          <span class="skill-name">Docker &amp; Git / GitHub</span>
+          <span class="skill-level" data-i18n="level.tools">Dev &amp; Tools</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="projects.tag">Karya &amp; Eksperimen</span>
+        <h2 class="section-title"><span data-i18n="projects.titlePre">Proyek</span> <span class="gradient-text" data-i18n="projects.titlePost">Pilihan</span></h2>
+        <p class="section-subtitle" data-i18n="projects.subtitle">Klik kartu proyek untuk melihat pratinjau dashboard/web, atau buka repository GitHub-nya</p>
+      </div>
+
+      <div class="projects-filter">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Semua</button>
+        <button type="button" class="filter-btn" data-filter="ml" data-i18n="projects.filterMl">Machine Learning</button>
+        <button type="button" class="filter-btn" data-filter="nlp" data-i18n="projects.filterNlp">NLP / Text Mining</button>
+        <button type="button" class="filter-btn" data-filter="vision" data-i18n="projects.filterVision">Computer Vision</button>
+        <button type="button" class="filter-btn" data-filter="iot" data-i18n="projects.filterIot">IoT &amp; Dashboard</button>
+      </div>
+
+      <div class="projects-carousel-wrapper">
+        <button type="button" class="carousel-nav-btn carousel-prev" id="projPrev" aria-label="Proyek sebelumnya">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="projects-grid" id="projectsGrid">
+
+        <!-- AIRSENSE (LIVE LINK READY) -->
+        <article class="project-card glass-card featured" data-type="iot" data-project-id="airsense" tabindex="0">
+          <div class="project-featured-badge" data-i18n="badge.live">● Live Web</div>
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #5b9bd5, #38bdf8)">
+              <i class="fas fa-satellite-dish"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.airsense.cat">IoT · Web Dashboard</span>
+            <h3 class="project-title" data-i18n="proj.airsense.title">AirSense — Real-Time Air Quality Monitor</h3>
+            <p class="project-desc" data-i18n="proj.airsense.desc">
+              Dashboard pemantauan kualitas udara secara real-time dengan visualisasi indikator sensor yang bersih dan interaktif, telah di-deploy dan dapat diakses publik.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Web Dashboard</span>
+              <span class="tag">IoT</span>
+              <span class="tag">Real-Time</span>
+              <span class="tag">Vercel</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- TEXTSCOPE (LIVE LINK READY) -->
+        <article class="project-card glass-card featured" data-type="nlp" data-project-id="textscope" tabindex="0">
+          <div class="project-featured-badge" data-i18n="badge.live">● Live Web</div>
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #3b82f6, #6366f1)">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.textscope.cat">NLP · Text Analysis Web App</span>
+            <h3 class="project-title" data-i18n="proj.textscope.title">TextScope — Text Analysis Platform</h3>
+            <p class="project-desc" data-i18n="proj.textscope.desc">
+              Aplikasi web analisis teks untuk mengekstrak pola, informasi, dan insight dari data teks tidak terstruktur menggunakan metode Natural Language Processing.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Text Analysis</span>
+              <span class="tag">Web App</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- AIRGUARD (LIVE LINK READY) -->
+        <article class="project-card glass-card featured" data-type="ml" data-project-id="airguard" tabindex="0">
+          <div class="project-featured-badge" data-i18n="badge.live">● Live Web</div>
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #0284c7, #38bdf8)">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.airguard.cat">Early Warning System · Streamlit</span>
+            <h3 class="project-title" data-i18n="proj.airguard.title">AirGuard — Air Quality Early Warning</h3>
+            <p class="project-desc" data-i18n="proj.airguard.desc">
+              Aplikasi dashboard peringatan dini kualitas udara berbasis Streamlit untuk memantau kondisi udara, menganalisis risiko, dan memberi visualisasi interaktif secara publik.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Early Warning</span>
+              <span class="tag">Dashboard</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- AERIS -->
+        <article class="project-card glass-card featured" data-type="ml" data-project-id="aeris" tabindex="0">
+          <div class="project-featured-badge" data-i18n="badge.featured">★ Unggulan</div>
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #0ea5e9, #2563eb)">
+              <i class="fas fa-wind"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.aeris.cat">Frontend &amp; Data Viz · Proyek Tim</span>
+            <h3 class="project-title" data-i18n="proj.aeris.title">AERIS — Deteksi Anomali Kualitas Udara Surabaya</h3>
+            <p class="project-desc" data-i18n="proj.aeris.desc">
+              Merancang UI/UX dan antarmuka dashboard React terhubung ke backend API untuk menyajikan kualitas udara standar ISPU, grafik tren polutan, prediksi 3 jam ke depan, dan anomali Isolation Forest.
+            </p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Isolation Forest</span>
+              <span class="tag">ISPU</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- INTERVIEW TEXT MINING -->
+        <article class="project-card glass-card" data-type="nlp" data-project-id="interview-textmining" tabindex="0">
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #10b981, #0ea5e9)">
+              <i class="fas fa-file-alt"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/lindanggara/interview-textmining-platform" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.interview.cat">Streamlit · Text Mining</span>
+            <h3 class="project-title" data-i18n="proj.interview.title">AI Mock Interview Simulator</h3>
+            <p class="project-desc" data-i18n="proj.interview.desc">
+              Aplikasi simulasi wawancara Data Science berbasis Streamlit dengan analisis teks TF-IDF, cosine similarity, dan ekstraksi pola n-gram untuk memberi umpan balik evaluasi jawaban.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Streamlit</span>
+              <span class="tag">TF-IDF</span>
+              <span class="tag">Cosine Similarity</span>
+              <span class="tag">n-gram</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/lindanggara/interview-textmining-platform" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ELECTROREC (LIVE LINK READY) -->
+        <article class="project-card glass-card featured" data-type="ml" data-project-id="electrorec" tabindex="0">
+          <div class="project-featured-badge" data-i18n="badge.live">● Live Web</div>
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #8b5cf6, #60a5fa)">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.electrorec.cat">Recommender System · Streamlit</span>
+            <h3 class="project-title" data-i18n="proj.electrorec.title">ElectroRec — Rekomendasi Produk Elektronik</h3>
+            <p class="project-desc" data-i18n="proj.electrorec.desc">
+              Sistem rekomendasi produk elektronik menggunakan Content-Based Filtering dan Hybrid Scoring pada dataset Amazon Sales, lengkap dengan web interaktif Streamlit.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-Learn</span>
+              <span class="tag">Content-Based</span>
+              <span class="tag">Streamlit</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- BATIKMATCH -->
+        <article class="project-card glass-card" data-type="vision" data-project-id="batikmatch" tabindex="0">
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #64748b, #38bdf8)">
+              <i class="fas fa-search"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.batikmatch.cat">Computer Vision · Deep Learning</span>
+            <h3 class="project-title" data-i18n="proj.batikmatch.title">BatikMatch — Pengenalan Motif Batik</h3>
+            <p class="project-desc" data-i18n="proj.batikmatch.desc">
+              Sistem pengenalan motif batik Indonesia berbasis Convolutional Neural Network (CNN) dengan transfer learning untuk mendukung pelestarian budaya melalui AI.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">CNN</span>
+              <span class="tag">Keras</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- IMBALANCED ML COMPARISON -->
+        <article class="project-card glass-card" data-type="ml" data-project-id="imbalanced-ml" tabindex="0">
+          <div class="project-thumbnail">
+            <div class="project-thumb-bg" style="background: linear-gradient(135deg, #4f46e5, #06b6d4)">
+              <i class="fas fa-balance-scale"></i>
+            </div>
+            <div class="project-overlay">
+              <button type="button" class="project-action js-open-preview" title="Lihat Dashboard / Web">
+                <i class="fas fa-desktop"></i>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="project-action js-repo-link" title="GitHub Repo">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-category" data-i18n="proj.imbalanced.cat">Machine Learning · Model Evaluation</span>
+            <h3 class="project-title" data-i18n="proj.imbalanced.title">Komparasi Algoritma ML pada Dataset Imbalance</h3>
+            <p class="project-desc" data-i18n="proj.imbalanced.desc">
+              Penanganan ketidakseimbangan kelas dengan Random Oversampling, Undersampling, dan SMOTE, serta evaluasi Logistic Regression, Random Forest, Decision Tree, dan SVM menggunakan ROC-AUC &amp; PR Curve.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SMOTE</span>
+              <span class="tag">ROC-AUC</span>
+              <span class="tag">SVM / RF</span>
+            </div>
+            <div class="project-card-actions">
+              <button type="button" class="btn-card btn-card-primary js-open-preview">
+                <i class="fas fa-desktop"></i> <span data-i18n="btn.viewDashboard">Dashboard / Web</span>
+              </button>
+              <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn-card btn-card-outline js-repo-link">
+                <i class="fab fa-github"></i> <span data-i18n="btn.repo">Repo GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        </div>
+
+        <button type="button" class="carousel-nav-btn carousel-next" id="projNext" aria-label="Proyek berikutnya">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="projects-carousel-footer">
+        <div class="carousel-dots" id="projDots" aria-label="Navigasi halaman proyek"></div>
+        <span class="carousel-hint">
+          <i class="fas fa-arrows-alt-h"></i>
+          <span data-i18n="projects.scrollHint">Geser ke samping atau klik panah untuk melihat semua proyek</span>
+        </span>
+      </div>
+
+      <div class="projects-cta">
+        <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fab fa-github"></i> <span data-i18n="projects.ctaGithub">Lihat Lainnya di GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE & ORGANIZATION ==================== -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="exp.tag">Kepemimpinan &amp; Aktivitas</span>
+        <h2 class="section-title"><span data-i18n="exp.titlePre">Organisasi &amp;</span> <span class="gradient-text" data-i18n="exp.titlePost">Kepanitiaan</span></h2>
+        <p class="section-subtitle" data-i18n="exp.subtitle">Pengalaman berkontribusi di lingkungan mahasiswa dan kepanitiaan kampus PENS</p>
+      </div>
+
+      <div class="exp-grid">
+        <div class="exp-card glass-card">
+          <div class="exp-header">
+            <div class="exp-icon"><i class="fas fa-users"></i></div>
+            <div>
+              <h3 data-i18n="exp.orgHeading">Pengalaman Organisasi</h3>
+              <span class="exp-meta">HIMIT PENS · 2025 – Sekarang</span>
+            </div>
+          </div>
+          <div class="exp-item">
+            <h4 data-i18n="exp.orgTitle">Staf Muda Departemen Dalam Negeri — HIMIT PENS</h4>
+            <p class="exp-org-name">Himpunan Mahasiswa Teknik Informatika Politeknik Elektronika Negeri Surabaya</p>
+            <ul class="exp-bullets">
+              <li data-i18n="exp.orgB1">Mengelola program SAHABAT HIMIT yang berfokus pada pengingat administrasi mahasiswa (absensi, UKT, dan daftar ulang).</li>
+              <li data-i18n="exp.orgB2">Mengelola program Sambatin sebagai wadah aspirasi, pengaduan mahasiswa, serta penyampaian solusi kendala perkuliahan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-card">
+          <div class="exp-header">
+            <div class="exp-icon"><i class="fas fa-calendar-check"></i></div>
+            <div>
+              <h3 data-i18n="exp.commHeading">Pengalaman Kepanitiaan</h3>
+              <span class="exp-meta">PENS · 2024 – 2026</span>
+            </div>
+          </div>
+          <ul class="comm-list">
+            <li>
+              <strong>Steering Committee — Dynamic ITDS PENS 2026</strong>
+              <span data-i18n="exp.c1">Perencanaan program pengenalan jurusan</span>
+            </li>
+            <li>
+              <strong data-i18n="exp.c2Title">Koordinator Divisi Kesekretariatan — HIMITOPIA 2026</strong>
+              <span data-i18n="exp.c2">Koordinasi administrasi, surat menyurat, dan dokumentasi kegiatan</span>
+            </li>
+            <li>
+              <strong data-i18n="exp.c3Title">Sekretaris — Sambut Wisuda HIMIT PENS 2026</strong>
+              <span data-i18n="exp.c3">Publikasi dan penyampaian informasi kegiatan</span>
+            </li>
+            <li>
+              <strong data-i18n="exp.c4Title">Divisi Logistik — PKKMB x TECHNOGEAR PENS 2025</strong>
+              <span data-i18n="exp.c4">Persiapan dan distribusi kebutuhan logistik acara</span>
+            </li>
+            <li>
+              <strong data-i18n="exp.c5Title">Public Relations &amp; Humas — PKT PKO &amp; Suksesi HIMIT PENS</strong>
+              <span data-i18n="exp.c5">Mendukung publikasi dan penyampaian informasi kegiatan</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contact.tag">Mari Terhubung</span>
+        <h2 class="section-title"><span data-i18n="contact.titlePre">Hubungi</span> <span class="gradient-text" data-i18n="contact.titlePost">Saya</span></h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">Terbuka untuk peluang Kerja Praktik, kolaborasi proyek data, maupun diskusi</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info glass-card">
+          <h3 data-i18n="contact.connectTitle">Mari Terhubung</h3>
+          <p data-i18n="contact.connectDesc">Tertarik berdiskusi mengenai proyek sains data, pengembangan dashboard, atau peluang magang / Kerja Praktik? Jangan ragu untuk menghubungi saya!</p>
+          <div class="contact-links">
+            <a href="mailto:intanazzuhra753@gmail.com" class="contact-link" id="emailContact">
+              <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span id="emailDisplay">intanazzuhra753@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" class="contact-link" id="githubContact">
+              <div class="contact-link-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <strong>GitHub</strong>
+                <span id="githubDisplay">@azzuhra-28</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/intan-azzuhra-300a78334/" target="_blank" rel="noopener noreferrer" class="contact-link" id="linkedinContact">
+              <div class="contact-link-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span id="linkedinDisplay">linkedin.com/in/intan-azzuhra-300a78334</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm">
+          <h3 data-i18n="contact.formTitle">Kirim Pesan</h3>
+          <div class="form-group">
+            <label for="name" data-i18n="contact.nameLabel">Nama</label>
+            <input type="text" id="name" placeholder="Nama Anda" data-i18n-placeholder="contact.namePh" required />
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="contact.emailLabel">Email</label>
+            <input type="email" id="email" placeholder="email@anda.com" data-i18n-placeholder="contact.emailPh" required />
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.subjectLabel">Subjek</label>
+            <input type="text" id="subject" placeholder="Diskusi Proyek / Kerja Praktik" data-i18n-placeholder="contact.subjectPh" />
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.messageLabel">Pesan</label>
+            <textarea id="message" rows="4" placeholder="Tulis pesan Anda di sini..." data-i18n-placeholder="contact.messagePh" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> <span data-i18n="contact.sendBtn">Kirim Pesan</span>
+          </button>
+          <p class="form-note" data-i18n="contact.formNote">* Form ini akan membuka aplikasi email Anda secara otomatis</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Azzuhra<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p><span data-i18n="footer.builtBy">Dirancang &amp; Dibangun oleh</span> <span id="footerName">Intan Azzuhra Permadani</span></p>
+        <div class="footer-socials">
+          <a href="https://github.com/azzuhra-28" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/intan-azzuhra-300a78334/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:intanazzuhra753@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Intan Azzuhra Permadani. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT PREVIEW MODAL ==================== -->
+  <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="project-modal-backdrop" id="modalBackdrop"></div>
+    <div class="project-modal-dialog glass-card">
+      <div class="project-modal-header">
+        <div>
+          <span class="project-category" id="modalCategory">Category</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Tutup preview">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <div class="project-modal-preview">
+        <div class="browser-bar">
+          <div class="browser-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="browser-url" id="modalUrlBar">Live Dashboard / Web Preview</div>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="browser-open-btn" id="modalOpenExternal">
+            <i class="fas fa-external-link-alt"></i> <span data-i18n="modal.openNewTab">Buka Tab Baru</span>
+          </a>
+        </div>
+
+        <div class="preview-stage" id="previewStage"></div>
+      </div>
+
+      <div class="project-modal-body">
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="project-tags" id="modalTags"></div>
+      </div>
+
+      <div class="project-modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalDemoBtn">
+          <i class="fas fa-external-link-alt"></i> <span data-i18n="modal.openDemo">Buka Dashboard / Web</span>
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="modalRepoBtn">
+          <i class="fab fa-github"></i> <span data-i18n="modal.openRepo">Lihat GitHub Repo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
